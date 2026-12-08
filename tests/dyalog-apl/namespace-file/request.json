@@ -1,0 +1,6 @@
+{
+  "track_slug": "dyalog-apl",
+  "files": {
+    "AffineCipher.apln": ":Namespace AffineCipher\n\n    ⍝ ⍺ is the key a b, and ⍵ is the phrase\n    Encode←{\n        a b←⍺\n        1≠a∨26:'a and m must be coprime.'⎕SIGNAL 11\n        26|b+a×⍵\n    }\n\n    IsLamp←{'⍝'=⍵}\n\n:EndNamespace\n"
+  }
+}

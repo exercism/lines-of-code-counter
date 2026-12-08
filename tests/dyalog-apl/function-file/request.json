@@ -1,0 +1,6 @@
+{
+  "track_slug": "dyalog-apl",
+  "files": {
+    "Bob.aplf": "Bob←{\n    ⍝ Remove the whitespace\n    s←⍵~' ',⎕UCS 9 10 13\n\n    0=≢s:'Fine. Be that way!'\n    yell←(s≡1⎕C s)∧s≢⎕C s ⍝ this line isn't a comment\n    yell:'Calm down, I know what I''m doing!'\n    'Whatever.'\n}\n"
+  }
+}

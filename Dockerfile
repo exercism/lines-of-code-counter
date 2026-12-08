@@ -16,7 +16,7 @@ RUN bundle config set deployment 'true' && \
 # This is the fork's master at the time it was pinned.
 # To move to a newer tokei, change this SHA in a PR, so the golden tests run before it can deploy.
 # Changing the SHA also busts the Docker cache for the tokei build.
-ARG TOKEI_SHA=1b423ca20090cad5b966729f1072b5ecb1cfb1d1
+ARG TOKEI_SHA=b4d49f021e526b4060f7468c839310dce4b75eb3
 RUN cargo install --git https://github.com/exercism/tokei --rev ${TOKEI_SHA} tokei
 
 FROM public.ecr.aws/lambda/ruby:4.0.2026.11.24.13 AS runtime
