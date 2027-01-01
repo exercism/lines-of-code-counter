@@ -1,4 +1,4 @@
-FROM public.ecr.aws/lambda/ruby:4.0.2026.11.24.13 AS build
+FROM public.ecr.aws/lambda/ruby:4.0.2026.12.18.06 AS build
 
 RUN dnf install gcc make -y
 
@@ -19,7 +19,7 @@ RUN bundle config set deployment 'true' && \
 ARG TOKEI_SHA=8fd86193fd93a3b43e79a6b86dec2056d8eca91c
 RUN cargo install --git https://github.com/exercism/tokei --rev ${TOKEI_SHA} tokei
 
-FROM public.ecr.aws/lambda/ruby:4.0.2026.11.24.13 AS runtime
+FROM public.ecr.aws/lambda/ruby:4.0.2026.12.18.06 AS runtime
 
 ENV GEM_HOME=${LAMBDA_TASK_ROOT}
 WORKDIR ${LAMBDA_TASK_ROOT}
